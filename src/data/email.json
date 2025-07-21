@@ -1,0 +1,46 @@
+{
+  "signup": [
+    {
+      "id": 1,
+      "mail": "boopathi7476@gmail.com",
+      "password": "@13Boopathi",
+      "username": "boopathi7476",
+      "age": 25
+    },
+    {
+      "id": 2,
+      "mail": "boopathi7476@gmail.com",
+      "password": "@13Boopathi",
+      "username": "boopathi7476",
+      "age": 25
+    },
+    {
+      "id": "2991",
+      "mail": "boopathi7476@gmail.com",
+      "username": "boopathi_rk",
+      "password": "908078aA@123",
+      "age": 22
+    },
+    {
+      "id": "46c5",
+      "mail": "bhuvanesh@gmail.com",
+      "username": "bhuvanesh",
+      "password": "bhuvan@gmail.com",
+      "age": 25
+    },
+    {
+      "id": "4280",
+      "mail": "hari@gmail.com",
+      "username": "haritito",
+      "password": "hari@123",
+      "age": 23
+    },
+    {
+      "id": "b91f",
+      "mail": "cvbnklghjk@c",
+      "username": "vbnm",
+      "password": "ertyuiop",
+      "age": 25
+    }
+  ]
+}
